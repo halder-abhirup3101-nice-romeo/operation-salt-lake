@@ -104,5 +104,4 @@ upon Zenodo release]
 ```
 
 ## License
-
-[To be finalized — matching Project Delta's license]
+Creative Commons Attribution 4.0 International
